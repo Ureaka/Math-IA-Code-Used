@@ -19,6 +19,11 @@ predicted = model(t)
 # residuals
 residuals = v - predicted
 
+# rmse
+rmse = np.sqrt(np.mean(residuals**2))
+
+print("RMSE:", rmse, "m/s")
+
 
 # print biggest and smallest residuals
 print("Largest residual:", residuals.max(), "m/s")
